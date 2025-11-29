@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Tela de Importação -->
+    <div id="import-screen" class="screen active">
+        <div class="container">
+            <h1>📚 Flashcards</h1>
+            <p class="instruction">Cole seu CSV abaixo (frente,verso,categoria)</p>
+            <textarea id="csv-input" placeholder="Exemplo:&#10;Olá,Hello,Cumprimentos&#10;Casa,House,Vocabulário&#10;Gato,Cat,Animais"></textarea>
+            <button id="import-btn" class="btn-primary">Importar Cards</button>
+            <button id="load-existing-btn" class="btn-secondary">Carregar Cards Salvos</button>
+        </div>
+    </div>
+
+    <!-- Tela de Flashcards -->
+    <div id="flashcard-screen" class="screen">
+        <div class="header">
+            <div class="header-left">
+                <button id="shuffle-btn" class="icon-btn" title="Embaralhar">🔀</button>
+                <button id="delete-btn" class="icon-btn" title="Excluir card">🗑️</button>
+            </div>
+            <div class="counter">
+                <span id="current-card">1</span> / <span id="total-cards">0</span>
+            </div>
+            <button id="add-more-btn" class="icon-btn" title="Adicionar mais cards">➕</button>
+        </div>
+
+        <div id="card-container">
+            <div id="flashcard" class="flashcard">
+                <div class="card-face front">
+                    <div class="category"></div>
+                    <div class="content"></div>
+                </div>
+                <div class="card-face back">
+                    <div class="category"></div>
+                    <div class="content"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="swipe-hint">
+            <span>← Deslize →</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
